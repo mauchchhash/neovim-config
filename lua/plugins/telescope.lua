@@ -1,12 +1,20 @@
-local Util = require("lazyvim.util")
+-- local Util = require("lazyvim.util")
 
 return {
   "nvim-telescope/telescope.nvim",
   keys = {
+    { "<leader>ff", "<cmd>Telescope find_files<cr>", desc = "Find Files (cwd)" },
+    { "<leader>sg", "<cmd>Telescope live_grep<cr>", desc = "Grep (Root Dir)" },
+    { "<leader>fF", false },
     {
       "<leader>,",
       "<cmd>Telescope buffers show_all_buffers=true ignore_current_buffer=true sort_lastused=true<cr>",
       desc = "Switch Buffer",
+    },
+    {
+      "<C-p>",
+      "<cmd>Telescope find_files<cr>",
+      desc = "Find Files",
     },
     -- { "<leader><space>", Util.telescope("files", { cwd = false }), desc = "Find Files (cwd)" },
     -- find
@@ -17,7 +25,7 @@ return {
     -- { "<leader>gs", "<cmd>Telescope git_status<CR>", desc = "status" },
     -- search
     -- { "<leader>sg", Util.telescope("live_grep", { cwd = false }), desc = "Grep (cwd)" },
-    -- { "<leader>sG", false },
+    { "<leader>sG", false },
   },
   opts = {
     defaults = {

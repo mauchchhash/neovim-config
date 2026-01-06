@@ -4,8 +4,8 @@ return {
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "tokyonight-night",
-      -- colorscheme = "catppuccin",
+      -- colorscheme = "tokyonight-night",
+      colorscheme = "catppuccin",
       -- colorscheme = "gruvbox",
     },
   },
